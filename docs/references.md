@@ -1,0 +1,18 @@
+# Primary sources reviewed 2027-01-01
+
+- [RFC 6749](https://www.rfc-editor.org/rfc/rfc6749.html)
+- [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750.html)
+- [RFC 7515](https://www.rfc-editor.org/rfc/rfc7515.html)
+- [RFC 7517](https://www.rfc-editor.org/rfc/rfc7517.html)
+- [RFC 7518](https://www.rfc-editor.org/rfc/rfc7518.html)
+- [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519.html)
+- [RFC 7638](https://www.rfc-editor.org/rfc/rfc7638.html)
+- [RFC 8414](https://www.rfc-editor.org/rfc/rfc8414.html)
+- [RFC 8725](https://www.rfc-editor.org/rfc/rfc8725.html)
+- [RFC 9068](https://www.rfc-editor.org/rfc/rfc9068.html)
+- [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700.html)
+- [RFC 9881](https://www.rfc-editor.org/rfc/rfc9881.html)
+- [RFC 9964](https://www.rfc-editor.org/rfc/rfc9964.html)
+- [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final)
+- [JDK providers](https://docs.oracle.com/en/java/javase/25/security/oracle-providers.html)
+- [Spring token generation](https://docs.spring.io/spring-security/reference/servlet/oauth2/authorization-server/core-model-components.html)
